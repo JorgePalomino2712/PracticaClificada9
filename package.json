@@ -1,0 +1,52 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.15",
+    "tailwindcss": "^4.1.15"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  },
+  "workbench.colorTheme": "One Dark Pro Night Flat",
+  "liveServer.settings.donotShowInfoMsg": true,
+  "editor.minimap.enabled": false,
+  "editor.formatOnSave": true,
+  "editor.guides.bracketPairs": true,
+  "workbench.iconTheme": "material-icon-theme",
+  "material-icon-theme.files.color": "#42a5f5",
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "css": false
+  },
+  "liveServer.settings.donotVerifyTags": true,
+  "cSpell.dictionaries": [
+    "\"cSpell.language\": \"en,es\","
+  ],
+  "cSpell.language": "es-ES",
+  "cSpell.userWords": [
+    "Banana",
+    "colombia",
+    "frutitas",
+    "inset"
+  ],
+  "prettier.prettierPath": ".prettierignore",
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "notebook.defaultFormatter": "esbenp.prettier-vscode",
+  "prettier.documentSelectors": [
+    "[   \"**/*.js\",   \"**/*.jsx\",   \"**/*.ts\",   \"**/*.tsx\",   \"**/*.json\",   \"**/*.css\",   \"**/*.scss\",   \"**/*.html\",   \"**/*.md\" ]"
+  ],
+  "prettier.requireConfig": false,
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  }
+}
